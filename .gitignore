@@ -2,30 +2,27 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# Virtual environments
 .venv/
 venv/
-
-# Environment variables
-.env
-.env.*
-
-!.env.example
-
-# Data
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
+env/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# dbt
-target/
-dbt_packages/
-logs/
+# Environment variables
+.env
 
-# Power BI
-**/.pbi/cache.abf
+# Data
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Logs
+logs/
 
 # IDE
 .vscode/
