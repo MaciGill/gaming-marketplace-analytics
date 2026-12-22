@@ -1,7 +1,10 @@
 # ADR-001: Data Platform Architecture
 
 ## Status
-Accepted
+Superseded
+
+## Superseded by
+ADR-003: DuckDB and PostgreSQL Architecture
 
 ## Context
 
